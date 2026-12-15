@@ -32,10 +32,21 @@ Telecom-Churn-Data-Analysis/
 
 ## Key Findings
 
-- Month-to-month contracts churn far more than 1-/2-year contracts
-- Churn is heavily concentrated in customers' first few months (low tenure)
-- Customers paying by electronic check churn more than those on automatic payment methods
-- Customers without add-on services (Online Security, Tech Support) churn more
+Overall churn rate: **26.5%**
+
+- Month-to-month contracts churn at **42.7%**, versus 11.3% (one-year) and 2.8% (two-year)
+- Customers in their first 6 months churn at **52.9%**; after 48+ months only 9.5%
+- Electronic check payers churn at **45.3%**, versus ~15-17% on automatic payments
+- Senior citizens churn at 41.7% versus 23.6% for non-seniors
+- Customers without Online Security or Tech Support churn at ~42%, versus ~15% for those with them
+
+## Model Results (Logistic Regression baseline)
+
+| Metric | Value |
+|---|---|
+| Accuracy | 81% |
+| ROC AUC | 0.84 |
+| Churn precision / recall | 0.66 / 0.57 |
 
 ## Tech Stack
 
